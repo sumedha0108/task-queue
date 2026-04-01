@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+
+# Environment variables - never push this, contains your Gmail password
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated output files 
+output_reports/
+test_assets/
+
+# VS Code settings
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
